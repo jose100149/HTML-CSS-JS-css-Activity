@@ -1,0 +1,124 @@
+test {
+  color: Almond;
+}
+test {
+  color: Brass;
+}test {
+  color: Bronze;
+}test {
+  color: Brown;
+}test {
+  color: Buff;
+}test {
+  color: Burgundy;
+}test {
+  color: Burnt Sienna	;
+}test {
+  color: Burnt Umber	;
+}test {
+  color: Camel;
+}test {
+  color: Chestnut;
+}test {
+  color: Chocolate;
+}test {
+  color: Cinnamon;
+}test {
+  color: Coffee;
+}test {
+  color: Cognac;
+}test {
+  color: Copper;
+}test {
+  color: Cordovan;
+}test {
+  color: Dark Brown	;
+}test {
+  
+  color: Dark Red	
+  color: Dark Tan	
+  color: Ecru	
+  color: Fallow	
+  color: Fawn	
+  color: Garnet	
+  color: Golden Brown	
+  color: Khaki	
+  color: Light Brown	
+  color: Mahogany	
+  color: Maroon	
+  color: Mocha	
+  color: Nude	
+  color: Ochre	
+  color: Olive Green	
+  color: Oxblood	
+  color: Puce	
+  color: Red Brown	
+  color: Red Ochre
+  color: color: Russet	
+  color: Saddle Brown	
+  color: Sand	
+  color: Sienna	
+  color: Tan	
+  color: Taupe	
+  color: Tuscan Red
+  color: Wheat	
+  color: Wine}
+
+
+body {
+  background-color: ;
+}
+
+h1{
+  color: ;
+  
+  font-size: 40px;
+  margin-bottom: 100px;
+  text-shadow: -2px 2px ;
+  font-family: monospace;
+}
+
+h2 {
+  color: mediumvioetred;
+  font-size: 35px;
+  margin-bottom: 100px;
+  text-shadow: -2px 2px ;
+  font-family: monospace;
+}
+
+h3 {
+  color: blue;
+  font-size: 20px;
+  margin-bottom: 100px;
+  text-shadow: -2px 2px skyblue;
+  font-family: monospace;
+}
+
+h4 {
+  color: orangered;
+  font-size: 25px;
+  margin-bottom: 100px;
+  text-shadow: -2px 2px darkorange;
+  font-family: monospace;
+}
+
+p {
+  color: aquamarine;
+  font-size: 19px;
+  margin-bottom: 100px;
+  text-shadow: -2px 2px mediumaquamarine;
+  font-family: monospace;
+}
+
+img{
+  border: inset 5px;
+    border-color: royalblue;
+    border-radius: 10px;
+}
+
+li{
+  color: darkgoldenrod;
+  border: inset 5px lightgoldenrodyellow;
+  font-family: monospace;
+  
+}
